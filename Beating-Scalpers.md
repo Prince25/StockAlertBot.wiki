@@ -13,7 +13,7 @@ a. Walmart announces their drops which means everybody is prepared to grab one. 
 a. If you know there's a chance of a drop, make an account with the drop and pre-fill your information (shipping address, payment information) BEFORE the drop. Every second of typing is someone else completing their order.\
 b. Use your browser's incognito mode or your phone to make your purchases. Pages tend to load quicker than a normal browser window thanks to simplified pages for mobile and less extensions having to load in incognito. Kohl's website once showed "Not in stock" on a web browser while the mobile page allowed me to add it to cart. Use phone with your data plan if possible for checkout while you refresh on your computer.\
 c. Use Apple Pay or PayPal if possible!! It makes the checkout process much quicker and even fills information in for you. Plus, credit card companies can sometimes decline large transactions. It cost me a PS5. (P.S. don't use debit)\
-d. During drop times, you can get an extension to automatically refresh for you. Make sure it allows you to set a random time intervals though or else you might get IP banned for refreshing too quickly . I used "Easy auto refresh" for chrome.
+d. During drop times, you can get an extension to automatically refresh for you. Make sure it allows you to set a random time intervals though or else you might get IP banned for refreshing too quickly . I used "[Easy Auto Refresh](https://chrome.google.com/webstore/detail/easy-auto-refresh/aabcgdmkeabbnleenpncegpcngjpnjkc?hl=en)" for chrome.
 
 Need more help? Add me on discord: Prince#0584 or [Steam](https://steamcommunity.com/id/prince25/).\
 Did I help? Consider buying me a [pizza](https://www.buymeacoff.ee/PrinceSingh).
