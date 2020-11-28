@@ -1,4 +1,4 @@
-Now that I've secured everything I wanted: a new PC [build](https://pcpartpicker.com/user/prince25/saved/qfNd99) and 2 PS5's (from [AntOnline](https://i.imgur.com/toCWCti.png) and [Gamestop](https://i.imgur.com/sV22rCV.png)), I'm going to share what I've learned throughout the arduous process and give you some tips on how to get what you want before scalpers do.
+Now that I've secured everything I wanted: a new PC [build](https://pcpartpicker.com/user/prince25/saved/qfNd99) and 3 PS5's (from [AntOnline](https://i.imgur.com/toCWCti.png), [Gamestop](https://i.imgur.com/sV22rCV.png) and apparently [Dell](https://i.imgur.com/Oz7dAxK.png)), I'm going to share what I've learned throughout the arduous process and give you some tips on how to get what you want before scalpers do.
 
 ![](https://i.imgur.com/nhwR2L2.png)
 
