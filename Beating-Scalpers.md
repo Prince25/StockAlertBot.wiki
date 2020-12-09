@@ -1,6 +1,8 @@
 Now that I've secured everything I wanted: a new PC [build](https://pcpartpicker.com/user/prince25/saved/qfNd99) and 3 PS5's (from [AntOnline](https://i.imgur.com/toCWCti.png), [Gamestop](https://i.imgur.com/sV22rCV.png) and apparently [Dell](https://i.imgur.com/Oz7dAxK.png)), I'm going to share what I've learned throughout the arduous process and give you some tips on how to get what you want before scalpers do.
 
-![](https://i.imgur.com/nhwR2L2.png)
+<p align="center">
+  <img src="https://i.imgur.com/nhwR2L2.png" />
+</p>
 
 1. You need an alert system when something goes in stock. Online alerts, Twitter, store notifications work but aren't as effective due to the delay and long intervals between checks. You need an alert system that's running locally (on your machine), allowing you the freedom of setting your own intervals. I have written my own [program](https://github.com/PrinceS25/InventoryAlertBot), but you can also use [Distill](https://distill.io/) (really good but requires setup). There is also [Octoshop](https://www.instok.org/octoshop), an extension that checks for price changes and compares with other stores. That's how I got good deals. If you don't want to use local alerts, then [StockDrops](https://stockdrops.net/) is your best bet. Just know that it's also being used by over 50K other people.
 
